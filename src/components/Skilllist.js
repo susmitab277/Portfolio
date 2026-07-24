@@ -6,7 +6,8 @@ const Skilllist = ({list}) => {
     <div className='skil-container'>
         <div className='skillset-container'>
             <div className='skill-card'>
-                <img className='skill-image' src={list.img} alt="Skills Image"/>
+<img className='skill-image' src={list.img} alt={list.title}/>
+
             </div>
             <p className='Skill-title'>
                 {list.title}
