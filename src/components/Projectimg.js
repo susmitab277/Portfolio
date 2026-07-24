@@ -1,7 +1,7 @@
 import React from 'react'
 import Probg from '../pictures/proImg.avif'
 import './projectimgstyle.css'
-import { Link } from 'react-router-dom'
+//import { Link } from 'react-router-dom'
 
 const Projectimg = (props) => {
   const mystyle = {
