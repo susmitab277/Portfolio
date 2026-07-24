@@ -6,7 +6,7 @@ const Projectlist = ({list}) => {
     <div className='work-container'>
         <div className='project-container'>
             <div className='project-card'>
-                <img src={list.img} alt="Project Image"/>
+               <img src={list.img} alt={list.title}/>
             </div>
             <h2 className='project-title'>
                 {list.title}
