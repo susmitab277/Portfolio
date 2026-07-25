@@ -1,5 +1,5 @@
 import React from 'react'
-import { Route,Routes} from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import Home from './router/Home'
 import About from './router/About'
 import Projects from './router/Projects'
@@ -9,13 +9,13 @@ const App = () => {
   return (
     <div>
       <Routes>
-        <Route exact path = '/' element = {<Home/>}/>
-        <Route path = '/about' element = {<About/>}/>
-        <Route path = '/projects' element = {<Projects/>}/>
-        <Route path = '/contact' element = {<Contact/>}/>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/portfolio' element={<Home/>}/>
+        <Route path='/about' element={<About/>}/>
+        <Route path='/projects' element={<Projects/>}/>
+        <Route path='/contact' element={<Contact/>}/>
       </Routes>
     </div>
   )
 }
-
 export default App
