@@ -25,7 +25,7 @@ const Skillapi = [
     },
     {
         title: 'CORE JAVA',
-        img: core-java
+        img: java
     {
         title : 'GITHUB',
         img : github
