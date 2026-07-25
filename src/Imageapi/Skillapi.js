@@ -4,6 +4,8 @@ import JavaScript from '../pictures/javascript.png'
 import React from '../pictures/react.png'
 import github from '../pictures/github.png'
 import mysql from '../pictures/Mysql.png'
+import java from '../pictures/java.png'
+
 
 
 const Skillapi = [
